@@ -1,6 +1,7 @@
 # Kicks Cup
 
-[![Build](https://github.com/nattapongsindhu/kicks-cup/actions/workflows/ci.yml/badge.svg)](https://github.com/nattapongsindhu/kicks-cup/actions)
+[![CI](https://github.com/nattapongsindhu/kicks-cup/actions/workflows/ci.yml/badge.svg)](https://github.com/nattapongsindhu/kicks-cup/actions/workflows/ci.yml)
+[![Live website](https://img.shields.io/website?url=https%3A%2F%2Fkicks-cup.onrender.com&label=live%20website)](https://kicks-cup.onrender.com)
 [![Deploy on Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy)
 
 Live website: **[kicks-cup.onrender.com](https://kicks-cup.onrender.com)**
