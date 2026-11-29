@@ -1,0 +1,20 @@
+# Render Blueprint for the Kicks Cup Rust web service.
+# Secrets are never stored here: DATABASE_URL is supplied by the Render dashboard.
+services:
+  - type: web
+    name: kicks-cup
+    runtime: rust
+    plan: free
+    buildCommand: cargo build --release --locked
+    startCommand: ./target/release/kicks-cup
+    healthCheckPath: /healthz
+    autoDeployTrigger: commit
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: RUST_LOG
+        value: kicks_cup=info,tower_http=info
+      - key: KC_SEED_PATH
+        value: data/seed.json
+      - key: KC_TEAM_REGISTRY
+        value: data/team_registry.json
