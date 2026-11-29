@@ -1,0 +1,24 @@
+{
+  "generated_at": "2026-11-29",
+  "source_url": "https://system.gotsport.com/org_event/events/51874/schedules?group=469445",
+  "teams": [],
+  "participations": [],
+  "cups": [{
+    "competition_id": "target-usa-cup",
+    "season_id": "target-usa-cup-2026",
+    "rounds": [
+      {"id":"quarter-finals","name":"Quarter-finals","date_label":"2026-07-17","clubs":8,"status":"done","note":"Target USA CUP 2026 U12 Boys 12B 9v9 Copper crossover quarter-finals.","sort_order":4},
+      {"id":"semi-finals","name":"Semi-finals","date_label":"2026-07-18","clubs":4,"status":"done","note":"Target USA CUP 2026 U12 Boys 12B 9v9 Copper crossover semi-finals.","sort_order":5},
+      {"id":"final","name":"Final","date_label":"2026-07-18","clubs":2,"status":"done","note":"Target USA CUP 2026 U12 Boys 12B 9v9 Copper finals.","sort_order":6}
+    ],
+    "ties": [
+      {"id":"target-u12-qf-1700","round_id":"quarter-finals","stage":"Quarter-finals","home_name":"BCH Lions FC","away_name":"Crow River SC","home_goals":8,"away_goals":1,"status":"final","note":"Target USA CUP 2026 U12 Boys 12B 9v9 Copper; Match #1700.","sort_order":1,"score_status":null,"home_penalties":null,"away_penalties":null,"winner_name":"BCH Lions FC","winner_basis":"final","extra_time":false},
+      {"id":"target-u12-qf-1701","round_id":"quarter-finals","stage":"Quarter-finals","home_name":"North Star FC 14B Legends","away_name":"Windy City FC","home_goals":0,"away_goals":3,"status":"final","note":"Target USA CUP 2026 U12 Boys 12B 9v9 Copper; Match #1701.","sort_order":2,"score_status":null,"home_penalties":null,"away_penalties":null,"winner_name":"Windy City FC","winner_basis":"final","extra_time":false},
+      {"id":"target-u12-qf-1702","round_id":"quarter-finals","stage":"Quarter-finals","home_name":"North Star FC Winona 14B","away_name":"Minnesota Rush 14B EDT 5","home_goals":1,"away_goals":2,"status":"final","note":"Target USA CUP 2026 U12 Boys 12B 9v9 Copper; Match #1702.","sort_order":3,"score_status":null,"home_penalties":null,"away_penalties":null,"winner_name":"Minnesota Rush 14B EDT 5","winner_basis":"final","extra_time":false},
+      {"id":"target-u12-qf-1703","round_id":"quarter-finals","stage":"Quarter-finals","home_name":"St. Anthony Village SC 14B","away_name":"Minneapolis United 14B Samba","home_goals":3,"away_goals":5,"status":"final","note":"Target USA CUP 2026 U12 Boys 12B 9v9 Copper; Match #1703.","sort_order":4,"score_status":null,"home_penalties":null,"away_penalties":null,"winner_name":"Minneapolis United 14B Samba","winner_basis":"final","extra_time":false},
+      {"id":"target-u12-sf-1704","round_id":"semi-finals","stage":"Semi-finals","home_name":"BCH Lions FC","away_name":"Windy City FC","home_goals":3,"away_goals":2,"status":"final","note":"Target USA CUP 2026 U12 Boys 12B 9v9 Copper; Match #1704.","sort_order":1,"score_status":null,"home_penalties":null,"away_penalties":null,"winner_name":"BCH Lions FC","winner_basis":"final","extra_time":false},
+      {"id":"target-u12-sf-1705","round_id":"semi-finals","stage":"Semi-finals","home_name":"Minnesota Rush 14B EDT 5","away_name":"Minneapolis United 14B Samba","home_goals":0,"away_goals":3,"status":"final","note":"Target USA CUP 2026 U12 Boys 12B 9v9 Copper; Match #1705.","sort_order":2,"score_status":null,"home_penalties":null,"away_penalties":null,"winner_name":"Minneapolis United 14B Samba","winner_basis":"final","extra_time":false},
+      {"id":"target-u12-final-1706","round_id":"final","stage":"Final","home_name":"BCH Lions FC","away_name":"Minneapolis United 14B Samba","home_goals":7,"away_goals":3,"status":"final","note":"Target USA CUP 2026 U12 Boys 12B 9v9 Copper; Final A, Match #1706.","sort_order":1,"score_status":null,"home_penalties":null,"away_penalties":null,"winner_name":"BCH Lions FC","winner_basis":"final","extra_time":false}
+    ]
+  }]
+}

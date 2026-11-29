@@ -1,0 +1,1035 @@
+{
+  "meta": {
+    "app": "kicks-cup",
+    "mode": "local-preview",
+    "generated_at": "2026-11-28",
+    "legacy_source": "none",
+    "legacy_sha256": "",
+    "notes": [
+      "Standalone youth tournament catalogue. No data is shared with thailand-football."
+    ]
+  },
+  "sources": [
+    {
+      "id": "norway-cup",
+      "title": "Norway Cup official match information",
+    "url": "https://norwaycup.no/en",
+      "retrieved_at": "2026-11-28",
+      "kind": "official",
+      "note": "Official 2026 schedule and results page."
+    },
+    {
+      "id": "norway-cup-period",
+      "title": "Norway Cup official tournament period",
+      "url": "https://www.fotball.no/finn-klubbturneringer/turneringssoknad/?tournamentApplicationId=491128",
+      "retrieved_at": "2026-11-28",
+      "kind": "official",
+      "note": "Official 2026 tournament period: 25 July-1 August."
+    },
+    {
+      "id": "gothia-cup",
+      "title": "Gothia Cup official results",
+    "url": "https://gothiacup.se",
+      "retrieved_at": "2026-11-28",
+      "kind": "official",
+      "note": "Official 2026 results service."
+    },
+    {
+      "id": "gothia-cup-faq",
+      "title": "Gothia Cup official FAQ",
+      "url": "https://gothiacup.se/en/document/faq",
+      "retrieved_at": "2026-11-28",
+      "kind": "official",
+      "note": "Official 2026 dates: 12-18 July."
+    },
+    {
+      "id": "helsinki-cup",
+      "title": "Helsinki Cup official 2026 information",
+    "url": "https://helsinkicup.fi/en/frontpage",
+      "retrieved_at": "2026-11-28",
+      "kind": "official",
+      "note": "Official 2026 dates and tournament information."
+    },
+    {
+      "id": "dana-cup",
+      "title": "Dana Cup official 2026 schedule",
+    "url": "https://www.danacup.dk/en",
+      "retrieved_at": "2026-11-28",
+      "kind": "official",
+      "note": "Official 2026 schedule announcement."
+    },
+    {
+      "id": "dana-cup-summary",
+      "title": "Dana Cup official 2026 summary",
+      "url": "https://www.danacup.dk/en/the-world-is-coming-to-hjoerring/",
+      "retrieved_at": "2026-11-28",
+      "kind": "official",
+      "note": "Official 2026 dates, host and scale."
+    },
+    {
+      "id": "target-usa-cup",
+      "title": "Target USA CUP official history",
+    "url": "https://usacup.org",
+      "retrieved_at": "2026-11-28",
+      "kind": "official",
+      "note": "Official 2026 champions/results entry point."
+    },
+    {
+      "id": "target-usa-cup-press-kit",
+      "title": "Target USA CUP 2026 official press kit",
+      "url": "https://usacup.org/wp-content/uploads/2026/07/UCUP_Press-Kit_Digital_26.pdf",
+      "retrieved_at": "2026-11-28",
+      "kind": "official",
+      "note": "Official 41st-edition, dates, scale and host details."
+    },
+    {
+      "id": "target-usa-cup-rules",
+      "title": "Target USA CUP official eligibility rules",
+      "url": "https://usacup.org/eligibilityrules/",
+      "retrieved_at": "2026-11-28",
+      "kind": "official",
+      "note": "Official age, gender and format rules."
+    },
+    {
+      "id": "target-usa-cup-u12-bch-lions",
+      "title": "Target USA CUP 2026 U12 Boys results — BCH Lions FC",
+      "url": "https://system.gotsport.com/org_event/events/51874/schedules?group=469445",
+      "retrieved_at": "2026-11-29",
+      "kind": "official",
+      "note": "Official GotSport schedule/results source for the BCH Lions FC U12 Boys bracket."
+    },
+    {
+      "id": "dallas-cup",
+      "title": "Dallas Cup official schedule and results",
+    "url": "https://www.dallascup.org",
+      "retrieved_at": "2026-11-28",
+      "kind": "official",
+      "note": "Official 2026 schedule and results page."
+    },
+    {
+      "id": "dallas-cup-summary",
+      "title": "Dallas Cup official 2026 tournament summary",
+      "url": "https://www.dallascup.org/post/philadelphia-union-rallies-to-win-2026-gordon-jago-super-group-championship",
+      "retrieved_at": "2026-11-28",
+      "kind": "official",
+      "note": "Official 2026 scale and championship summary."
+    },
+    {
+      "id": "donosti-cup",
+      "title": "Donosti Cup official 2026 results",
+    "url": "https://www.donosticup.com/en",
+      "retrieved_at": "2026-11-28",
+      "kind": "official",
+      "note": "Official 2026 results service."
+    },
+    {
+      "id": "micfootball",
+      "title": "MICFootball official tournament information",
+    "url": "https://micfootball.com",
+      "retrieved_at": "2026-11-28",
+      "kind": "official",
+      "note": "Official tournament and edition information."
+    },
+    {
+      "id": "micfootball-2026-terms",
+      "title": "MICFootball 2026 official terms",
+      "url": "https://micfootball.com/wp-content/uploads/2025/10/TERMINOS-Y-CONDICIONES_MICFOOTBALL26.pdf",
+      "retrieved_at": "2026-11-28",
+      "kind": "official",
+      "note": "Official 2026 dates and category rules."
+    }
+  ],
+  "nav": [
+    {
+      "title": "International Youth Cups",
+      "subtitle": "Latest available edition",
+      "items": [
+        {
+          "type": "competition",
+          "id": "dallas-cup",
+          "label": "Dallas Cup (USA)"
+        },
+        {
+          "type": "competition",
+          "id": "dana-cup",
+          "label": "Dana Cup (Denmark)"
+        },
+        {
+          "type": "competition",
+          "id": "donosti-cup",
+          "label": "Donosti Cup (Spain)"
+        },
+        {
+          "type": "competition",
+          "id": "gothia-cup",
+          "label": "Gothia Cup (Sweden)"
+        },
+        {
+          "type": "competition",
+          "id": "helsinki-cup",
+          "label": "Helsinki Cup (Finland)"
+        },
+        {
+          "type": "competition",
+          "id": "micfootball",
+          "label": "MIC Football Cup (Spain)"
+        },
+        {
+          "type": "competition",
+          "id": "norway-cup",
+          "label": "Norway Cup (Norway)"
+        },
+        {
+          "type": "competition",
+          "id": "target-usa-cup",
+          "label": "Target Cup (USA)"
+        }
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "id": "norway-cup",
+      "name": "Norway Cup",
+      "short_name": "Norway Cup",
+      "section": "International Youth Cups",
+      "category": "International youth tournament",
+      "kind": "cup",
+      "age_group": "U10-U19",
+      "sort_order": 1,
+      "active": true,
+      "official_name": "Norway Cup",
+      "aliases": [],
+      "group_label": "International Youth Cups",
+      "description": "2026 edition: 25 July-1 August in Oslo, Norway. The official competition page covers the 13-19 age range and publishes schedules/results.",
+      "source_ids": [
+        "norway-cup",
+        "norway-cup-period"
+      ],
+      "seasons": [
+        {
+          "id": "norway-cup-2026",
+          "label": "2026",
+          "is_current": true,
+          "verified": true,
+          "captured_at": "2026-11-28",
+          "age_group": "U10-U19",
+          "groups": [],
+          "matches": [],
+          "cup": {
+            "name": "Norway Cup 2026",
+            "sponsor": "Norway Cup",
+            "teams_count": 1857,
+            "prize": "",
+            "reward": "",
+            "rounds": [
+              {
+                "id": "final",
+                "name": "Final",
+                "date_label": "2026",
+                "clubs": 2,
+                "status": "done",
+                "note": "Published final records by category.",
+                "sort_order": 4
+              }
+            ],
+            "ties": [
+            ],
+            "past_editions": []
+          },
+          "scorers": [],
+          "news_ids": []
+        }
+      ]
+    },
+    {
+      "id": "gothia-cup",
+      "name": "Gothia Cup",
+      "short_name": "Gothia Cup",
+      "section": "International Youth Cups",
+      "category": "International youth tournament",
+      "kind": "cup",
+      "age_group": "U11-U18",
+      "sort_order": 2,
+      "active": true,
+      "official_name": "Gothia Cup",
+      "aliases": [],
+      "group_label": "International Youth Cups",
+      "description": "2026 edition: 12-18 July in Gothenburg, Sweden. The official results service lists boys and girls age groups through G18/B18.",
+      "source_ids": [
+        "gothia-cup",
+        "gothia-cup-faq"
+      ],
+      "seasons": [
+        {
+          "id": "gothia-cup-2026",
+          "label": "2026",
+          "is_current": true,
+          "verified": true,
+          "captured_at": "2026-11-28",
+          "age_group": "U11-U18",
+          "groups": [],
+          "matches": [],
+          "cup": {
+            "name": "Gothia Cup 2026",
+            "sponsor": "Gothia Cup",
+            "teams_count": 1964,
+            "prize": "",
+            "reward": "",
+            "rounds": [{"id":"final","name":"Final","date_label":"2026-07-18","clubs":2,"status":"done","note":"Published Boys 12 final result.","sort_order":4}],
+            "ties": [{"id":"gothia-b12-final","round_id":"final","stage":"Final","home_name":"Minerva Academy FC","away_name":"RS Sports Yellow","home_goals":2,"away_goals":1,"status":"final","note":"B12 Play off A final.","sort_order":1,"score_status":null,"home_penalties":null,"away_penalties":null,"winner_name":"Minerva Academy FC","winner_basis":"final","extra_time":false}],
+            "past_editions": []
+          },
+          "scorers": [],
+          "news_ids": []
+        }
+      ]
+    },
+    {
+      "id": "helsinki-cup",
+      "name": "Helsinki Cup",
+      "short_name": "Helsinki Cup",
+      "section": "International Youth Cups",
+      "category": "International youth tournament",
+      "kind": "cup",
+      "age_group": "U7-U18",
+      "sort_order": 3,
+      "active": true,
+      "official_name": "Helsinki Cup",
+      "aliases": [],
+      "group_label": "International Youth Cups",
+      "description": "2026 edition: 6-11 July in Helsinki, Finland. The official site reports 1,729 teams aged 7-18 and about 5,400 matches.",
+      "source_ids": [
+        "helsinki-cup"
+      ],
+      "seasons": [
+        {
+          "id": "helsinki-cup-2026",
+          "label": "2026",
+          "is_current": true,
+          "verified": true,
+          "captured_at": "2026-11-28",
+          "age_group": "U7-U18",
+          "groups": [],
+          "matches": [],
+          "cup": {
+            "name": "Helsinki Cup 2026",
+            "sponsor": "Helsinki Cup",
+            "teams_count": 1729,
+            "prize": "",
+            "reward": "",
+            "rounds": [
+              {
+                "id": "final",
+                "name": "Final",
+                "date_label": "2026",
+                "clubs": 2,
+                "status": "done",
+                "note": "Published final records by category.",
+                "sort_order": 4
+              }
+            ],
+            "ties": [
+              {
+                "id": "helsinki-cup-final-1",
+                "round_id": "final",
+                "stage": "Final",
+                "home_name": "Minerva Academy FC",
+                "away_name": "HJK",
+                "home_goals": 1,
+                "away_goals": 0,
+                "status": "final",
+                "note": "B12 A-final; Final match from the supplied Helsinki Cup Torneopal source: https://helsinkicup2026.torneopal.fi/taso/sarja.php?turnaus=hc2026&sarja=B12",
+                "sort_order": 1,
+                "score_status": null,
+                "home_penalties": null,
+                "away_penalties": null,
+                "winner_name": "Minerva Academy FC",
+                "winner_basis": "final",
+                "extra_time": false
+              }
+            ],
+            "past_editions": []
+          },
+          "scorers": [],
+          "news_ids": []
+        }
+      ]
+    },
+    {
+      "id": "dana-cup",
+      "name": "Dana Cup",
+      "short_name": "Dana Cup",
+      "section": "International Youth Cups",
+      "category": "International youth tournament",
+      "kind": "cup",
+      "age_group": "B11-B19 / G12-G19",
+      "sort_order": 4,
+      "active": true,
+      "official_name": "Dana Cup",
+      "aliases": [],
+      "group_label": "International Youth Cups",
+      "description": "2026 edition: 20-25 July in Hjørring, Denmark. Official reports record 931 teams from 53 nations; group play leads to A/B knockout finals.",
+      "source_ids": [
+        "dana-cup",
+        "dana-cup-summary"
+      ],
+      "seasons": [
+        {
+          "id": "dana-cup-2026",
+          "label": "2026",
+          "is_current": true,
+          "verified": true,
+          "captured_at": "2026-11-28",
+          "age_group": "B11-B19 / G12-G19",
+          "groups": [],
+          "matches": [],
+          "cup": {
+            "name": "Dana Cup 2026",
+            "sponsor": "Dana Cup",
+            "teams_count": 931,
+            "prize": "",
+            "reward": "",
+            "rounds": [
+              {
+                "id": "final",
+                "name": "Final",
+                "date_label": "2026",
+                "clubs": 4,
+                "status": "done",
+                "note": "Published B13 final records from official results and CupManager schedule.",
+                "sort_order": 4
+              }
+            ],
+            "ties": [
+              {
+                "id": "dana-cup-final-1",
+                "round_id": "final",
+                "stage": "Final",
+                "home_name": "Dazzle FC",
+                "away_name": "IFAC",
+                "home_goals": 1,
+                "away_goals": 0,
+                "status": "final",
+                "note": "B12 (7v7) final; verified result from published reports.",
+                "sort_order": 1,
+                "score_status": null,
+                "home_penalties": null,
+                "away_penalties": null,
+                "winner_name": "Dazzle FC",
+                "winner_basis": "final",
+                "extra_time": false
+              },
+              {
+                "id": "dana-cup-final-2",
+                "round_id": "final",
+                "stage": "Final",
+                "home_name": "RS Sports",
+                "away_name": "Hong Kong Football Club",
+                "home_goals": 1,
+                "away_goals": 0,
+                "status": "final",
+                "note": "B13 final; verified result from published reports.",
+                "sort_order": 2,
+                "score_status": null,
+                "home_penalties": null,
+                "away_penalties": null,
+                "winner_name": "RS Sports",
+                "winner_basis": "final",
+                "extra_time": false
+              },
+              {
+                "id": "dana-cup-final-3",
+                "round_id": "final",
+                "stage": "Final",
+                "home_name": "Valur FC 1",
+                "away_name": "Mercedarios",
+                "home_goals": 6,
+                "away_goals": 1,
+                "status": "final",
+                "note": "B14 (11v11) final; verified result from published reports.",
+                "sort_order": 3,
+                "score_status": null,
+                "home_penalties": null,
+                "away_penalties": null,
+                "winner_name": "Valur FC 1",
+                "winner_basis": "final",
+                "extra_time": false
+              },
+              {
+                "id": "dana-cup-final-4",
+                "round_id": "final",
+                "stage": "Final",
+                "home_name": "Rawahel",
+                "away_name": "Dazzle FC",
+                "home_goals": 5,
+                "away_goals": 3,
+                "status": "final",
+                "note": "B14 (7v7) final; verified result from published reports.",
+                "sort_order": 4,
+                "score_status": null,
+                "home_penalties": null,
+                "away_penalties": null,
+                "winner_name": "Rawahel",
+                "winner_basis": "final",
+                "extra_time": false
+              },
+              {
+                "id": "dana-cup-final-5",
+                "round_id": "final",
+                "stage": "Final",
+                "home_name": "Pors Football",
+                "away_name": "Gimletroll IK",
+                "home_goals": 2,
+                "away_goals": 0,
+                "status": "final",
+                "note": "B15 final; verified result from published reports.",
+                "sort_order": 5,
+                "score_status": null,
+                "home_penalties": null,
+                "away_penalties": null,
+                "winner_name": "Pors Football",
+                "winner_basis": "final",
+                "extra_time": false
+              },
+              {
+                "id": "dana-cup-final-6",
+                "round_id": "final",
+                "stage": "Final",
+                "home_name": "Flint Fotball",
+                "away_name": "Mercedarios",
+                "home_goals": 2,
+                "away_goals": 1,
+                "status": "final",
+                "note": "B16 (11v11) final; verified result from published reports.",
+                "sort_order": 6,
+                "score_status": null,
+                "home_penalties": null,
+                "away_penalties": null,
+                "winner_name": "Flint Fotball",
+                "winner_basis": "final",
+                "extra_time": false
+              },
+              {
+                "id": "dana-cup-final-7",
+                "round_id": "final",
+                "stage": "Final",
+                "home_name": "Austrått IL",
+                "away_name": "Green Sports Africa Academy",
+                "home_goals": 3,
+                "away_goals": 2,
+                "status": "final",
+                "note": "B16 (7v7) final; verified result from published reports.",
+                "sort_order": 7,
+                "score_status": null,
+                "home_penalties": null,
+                "away_penalties": null,
+                "winner_name": "Austrått IL",
+                "winner_basis": "final",
+                "extra_time": false
+              },
+              {
+                "id": "dana-cup-final-8",
+                "round_id": "final",
+                "stage": "Final",
+                "home_name": "Lillehammer FK",
+                "away_name": "Imås IL",
+                "home_goals": 2,
+                "away_goals": 0,
+                "status": "final",
+                "note": "B17 final; verified result from published reports.",
+                "sort_order": 8,
+                "score_status": null,
+                "home_penalties": null,
+                "away_penalties": null,
+                "winner_name": "Lillehammer FK",
+                "winner_basis": "final",
+                "extra_time": false
+              },
+              {
+                "id": "dana-cup-final-9",
+                "round_id": "final",
+                "stage": "Final",
+                "home_name": "Centre Sportif de Bamako",
+                "away_name": "NA Royal",
+                "home_goals": 6,
+                "away_goals": 1,
+                "status": "final",
+                "note": "B18-19 final; verified result from published reports.",
+                "sort_order": 9,
+                "score_status": null,
+                "home_penalties": null,
+                "away_penalties": null,
+                "winner_name": "Centre Sportif de Bamako",
+                "winner_basis": "final",
+                "extra_time": false
+              },
+              {
+                "id": "dana-cup-final-10",
+                "round_id": "final",
+                "stage": "Final",
+                "home_name": "KS Lechia Słowiecice",
+                "away_name": "South East Asia United",
+                "home_goals": 5,
+                "away_goals": 1,
+                "status": "final",
+                "note": "B11 (7v7) final; verified result from published reports.",
+                "sort_order": 10,
+                "score_status": null,
+                "home_penalties": null,
+                "away_penalties": null,
+                "winner_name": "KS Lechia Słowiecice",
+                "winner_basis": "final",
+                "extra_time": false
+              },
+              {
+                "id": "dana-cup-final-11",
+                "round_id": "final",
+                "stage": "Final",
+                "home_name": "FTA",
+                "away_name": "HB1",
+                "home_goals": 6,
+                "away_goals": 0,
+                "status": "final",
+                "note": "G12 (7v7) final; verified result from published reports.",
+                "sort_order": 11,
+                "score_status": null,
+                "home_penalties": null,
+                "away_penalties": null,
+                "winner_name": "FTA",
+                "winner_basis": "final",
+                "extra_time": false
+              },
+              {
+                "id": "dana-cup-final-12",
+                "round_id": "final",
+                "stage": "Final",
+                "home_name": "Fortuna Hjørring",
+                "away_name": "Hinna IL",
+                "home_goals": 4,
+                "away_goals": 0,
+                "status": "final",
+                "note": "G14 final; verified result from published reports.",
+                "sort_order": 12,
+                "score_status": null,
+                "home_penalties": null,
+                "away_penalties": null,
+                "winner_name": "Fortuna Hjørring",
+                "winner_basis": "final",
+                "extra_time": false
+              },
+              {
+                "id": "dana-cup-final-13",
+                "round_id": "final",
+                "stage": "Final",
+                "home_name": "Fortuna Hjørring",
+                "away_name": "Donn FK",
+                "home_goals": 4,
+                "away_goals": 0,
+                "status": "final",
+                "note": "G15 final; verified result from published reports.",
+                "sort_order": 13,
+                "score_status": null,
+                "home_penalties": null,
+                "away_penalties": null,
+                "winner_name": "Fortuna Hjørring",
+                "winner_basis": "final",
+                "extra_time": false
+              },
+              {
+                "id": "dana-cup-final-14",
+                "round_id": "final",
+                "stage": "Final",
+                "home_name": "Lillehammer FK",
+                "away_name": "Storm BK",
+                "home_goals": 1,
+                "away_goals": 0,
+                "status": "final",
+                "note": "G17 final; verified result from published reports.",
+                "sort_order": 14,
+                "score_status": null,
+                "home_penalties": null,
+                "away_penalties": null,
+                "winner_name": "Lillehammer FK",
+                "winner_basis": "final",
+                "extra_time": false
+              },
+              {
+                "id": "dana-cup-final-15",
+                "round_id": "final",
+                "stage": "Final",
+                "home_name": "Tiller IL",
+                "away_name": "Fortuna Hjørring",
+                "home_goals": 1,
+                "away_goals": 0,
+                "status": "final",
+                "note": "G18-19 final; verified result from published reports.",
+                "sort_order": 15,
+                "score_status": null,
+                "home_penalties": null,
+                "away_penalties": null,
+                "winner_name": "Tiller IL",
+                "winner_basis": "final",
+                "extra_time": false
+              }
+            ],
+            "past_editions": []
+          },
+          "scorers": [],
+          "news_ids": []
+        }
+      ]
+    },
+    {
+      "id": "target-usa-cup",
+      "name": "Target USA CUP",
+      "short_name": "USA CUP",
+      "section": "International Youth Cups",
+      "category": "International youth tournament",
+      "kind": "cup",
+      "age_group": "U8-U19",
+      "sort_order": 5,
+      "active": true,
+      "official_name": "Target USA CUP",
+      "aliases": [],
+      "group_label": "International Youth Cups",
+      "description": "2026 edition: 10-18 July in Blaine, Minnesota, USA; Weekend 10-12 July and Weeklong 14-18 July. Boys and girls divisions used group play followed by A/B playoffs; official sources report 1,150+ teams and 2,500+ matches. Champion names remain image-only in the official history page and are not invented here.",
+            "source_ids": [
+        "target-usa-cup",
+        "target-usa-cup-press-kit",
+        "target-usa-cup-rules",
+        "target-usa-cup-u12-bch-lions"
+      ],
+      "seasons": [
+        {
+          "id": "target-usa-cup-2026",
+          "label": "2026",
+          "is_current": true,
+          "verified": true,
+          "captured_at": "2026-11-28",
+          "age_group": "U8-U19",
+          "groups": [],
+          "matches": [],
+          "cup": {
+            "name": "Target USA CUP 2026",
+            "sponsor": "Target USA CUP",
+            "teams_count": 1150,
+            "prize": "",
+            "reward": "",
+            "rounds": [],
+            "ties": [],
+            "past_editions": []
+          },
+          "scorers": [],
+          "news_ids": []
+        }
+      ]
+    },
+    {
+      "id": "dallas-cup",
+      "name": "Dallas Cup",
+      "short_name": "Dallas Cup",
+      "section": "International Youth Cups",
+      "category": "International youth tournament",
+      "kind": "cup",
+      "age_group": "U10-U19",
+      "sort_order": 6,
+      "active": true,
+      "official_name": "Dallas Cup",
+      "aliases": [],
+      "group_label": "International Youth Cups",
+      "description": "2026 edition: 29 March-5 April in the Greater Dallas area, Texas, USA. Boys and girls U10-U19 competed across 21 divisions; official sources report 504 teams and 891 matches. The official schedule/results and past-champions pages remain the authority for match-level data.",
+      "source_ids": [
+        "dallas-cup",
+        "dallas-cup-summary"
+      ],
+      "seasons": [
+        {
+          "id": "dallas-cup-2026",
+          "label": "2026",
+          "is_current": true,
+          "verified": true,
+          "captured_at": "2026-11-28",
+          "age_group": "U10-U19",
+          "groups": [],
+          "matches": [],
+          "cup": {
+            "name": "Dallas Cup 2026",
+            "sponsor": "Dallas Cup",
+            "teams_count": 504,
+            "prize": "",
+            "reward": "",
+            "rounds": [{"id":"final","name":"Final","date_label":"2026-04-04","clubs":2,"status":"done","note":"U12 Boys final winner and 13U Boys final are recorded from retrieved Dallas Cup sources.","sort_order":4},{"id":"semi-finals","name":"Semi-finals","date_label":"2026-04-03","clubs":4,"status":"done","note":"13U Boys semi-finals from the pasted GotSport schedule.","sort_order":3},{"id":"quarter-finals","name":"Quarter-finals","date_label":"2026-04-02","clubs":8,"status":"done","note":"13U Boys quarter-finals from the pasted GotSport schedule.","sort_order":2},{"id":"group-stage","name":"Group stage","date_label":"2026-03-29 to 2026-04-01","clubs":32,"status":"done","note":"13U Boys group standings from the pasted GotSport schedule.","sort_order":1}],
+            "ties": [{"id":"dallas-u13-final","round_id":"final","stage":"Final","home_name":"FC Dallas 2013 Academy","away_name":"Inter Academy Texas DKSC 13B YANEZ","home_goals":1,"away_goals":3,"status":"final","note":"13U Boys Final A from pasted GotSport schedule.","sort_order":2,"score_status":null,"home_penalties":null,"away_penalties":null,"winner_name":"Inter Academy Texas DKSC 13B YANEZ","winner_basis":"final","extra_time":false},{"id":"dallas-u13-sf-a","round_id":"semi-finals","stage":"Semi-finals","home_name":"FC Dallas 2013 Academy","away_name":"Dallas Texans Academy ECNL B13","home_goals":1,"away_goals":0,"status":"final","note":"13U Boys Semi-Finals A from pasted GotSport schedule.","sort_order":1,"score_status":null,"home_penalties":null,"away_penalties":null,"winner_name":"FC Dallas 2013 Academy","winner_basis":"final","extra_time":false},{"id":"dallas-u13-sf-b","round_id":"semi-finals","stage":"Semi-finals","home_name":"Inter Academy Texas DKSC 13B YANEZ","away_name":"Academia O 2013 SELECT","home_goals":2,"away_goals":1,"status":"final","note":"13U Boys Semi-Finals B from pasted GotSport schedule.","sort_order":2,"score_status":null,"home_penalties":null,"away_penalties":null,"winner_name":"Inter Academy Texas DKSC 13B YANEZ","winner_basis":"final","extra_time":false},{"id":"dallas-u13-qf-a","round_id":"quarter-finals","stage":"Quarter-finals","home_name":"FC Dallas 2013 Academy","away_name":"Attack FC Sting FDL B13 A Sarmiento","home_goals":0,"away_goals":0,"status":"final","note":"13U Boys Quarter-Finals A; FC Dallas won 7-6 on penalties.","sort_order":1,"score_status":"penalties","home_penalties":7,"away_penalties":6,"winner_name":"FC Dallas 2013 Academy","winner_basis":"penalties","extra_time":false},{"id":"dallas-u13-qf-b","round_id":"quarter-finals","stage":"Quarter-finals","home_name":"Dallas Texans ECNL B13","away_name":"Inter Academy Texas DKSC 13B YANEZ","home_goals":0,"away_goals":2,"status":"final","note":"13U Boys Quarter-Finals B from pasted GotSport schedule.","sort_order":2,"score_status":null,"home_penalties":null,"away_penalties":null,"winner_name":"Inter Academy Texas DKSC 13B YANEZ","winner_basis":"final","extra_time":false},{"id":"dallas-u13-qf-c","round_id":"quarter-finals","stage":"Quarter-finals","home_name":"Academia O 2013 SELECT","away_name":"Austin FC U13","home_goals":1,"away_goals":1,"status":"final","note":"13U Boys Quarter-Finals C; Academia O won 5-4 on penalties.","sort_order":3,"score_status":"penalties","home_penalties":5,"away_penalties":4,"winner_name":"Academia O 2013 SELECT","winner_basis":"penalties","extra_time":false},{"id":"dallas-u13-qf-d","round_id":"quarter-finals","stage":"Quarter-finals","home_name":"Dallas Texans Academy ECNL B13","away_name":"FC23nxterafootball","home_goals":3,"away_goals":0,"status":"final","note":"13U Boys Quarter-Finals D from pasted GotSport schedule.","sort_order":4,"score_status":null,"home_penalties":null,"away_penalties":null,"winner_name":"Dallas Texans Academy ECNL B13","winner_basis":"final","extra_time":false}],
+            "past_editions": []
+          },
+          "scorers": [],
+          "news_ids": []
+        }
+      ]
+    },
+    {
+      "id": "donosti-cup",
+      "name": "Donosti Cup",
+      "short_name": "Donosti Cup",
+      "section": "International Youth Cups",
+      "category": "International youth tournament",
+      "kind": "cup",
+      "age_group": "B9-B18 and G9-G18",
+      "sort_order": 7,
+      "active": true,
+      "official_name": "Donosti Cup",
+      "aliases": [],
+      "group_label": "International Youth Cups",
+      "description": "International youth football tournament in San Sebastián, Spain. The 2026 edition ran from 6-12 July and included men's and women's categories.",
+      "source_ids": [
+        "donosti-cup"
+      ],
+      "seasons": [
+        {
+          "id": "donosti-cup-2026",
+          "label": "2026",
+          "is_current": true,
+          "verified": true,
+          "captured_at": "2026-11-28",
+          "age_group": "B9-B18 and G9-G18",
+          "groups": [],
+          "matches": [],
+          "cup": {
+            "name": "Donosti Cup 2026",
+            "sponsor": "Donosti Cup",
+            "teams_count": 910,
+            "prize": "",
+            "reward": "",
+            "rounds": [{"id":"final","name":"Final","date_label":"2026-07-12","clubs":2,"status":"done","note":"Published B13 final record from the supplied results extract.","sort_order":4}],
+            "ties": [],
+            "past_editions": []
+          },
+          "scorers": [],
+          "news_ids": []
+        }
+      ]
+    },
+    {
+      "id": "micfootball",
+      "name": "MIC Football Cup",
+      "short_name": "MIC Football Cup",
+      "section": "International Youth Cups",
+      "category": "International youth tournament",
+      "kind": "cup",
+      "age_group": "U12-U19",
+      "sort_order": 8,
+      "active": true,
+      "official_name": "MIC Football Cup",
+      "aliases": [
+        "Mediterranean International Cup"
+      ],
+      "group_label": "International Youth Cups",
+      "description": "2026 edition: 31 March-5 April on the Costa Brava, Spain. The official terms list U19, U18, U16, U15, U14, U13, U12-A, U12-B and F16 categories; matches use group and knockout phases.",
+      "source_ids": [
+        "micfootball",
+        "micfootball-2026-terms"
+      ],
+      "seasons": [
+        {
+          "id": "micfootball-2026",
+          "label": "2026",
+          "is_current": true,
+          "verified": true,
+          "captured_at": "2026-11-28",
+          "age_group": "U12-U19",
+          "groups": [],
+          "matches": [],
+          "cup": {
+            "name": "MIC Football Cup 2026",
+            "sponsor": "MIC Football Cup",
+            "teams_count": 482,
+            "prize": "",
+            "reward": "",
+            "rounds": [
+              {
+                "id": "final",
+                "name": "Final",
+                "date_label": "2026",
+                "clubs": 2,
+                "status": "done",
+                "note": "Published U12-A final result from the supplied MICFootball extract.",
+                "sort_order": 4
+              }
+            ],
+            "ties": [
+              {
+                "id": "micfootball-final-1",
+                "round_id": "final",
+                "stage": "Final",
+                "home_name": "UE Quart",
+                "away_name": "Deportivo Alavés",
+                "home_goals": 1,
+                "away_goals": 0,
+                "status": "final",
+                "note": "Archived category source row; excluded from the MIC U12-A view.",
+                "sort_order": 1,
+                "score_status": null,
+                "home_penalties": null,
+                "away_penalties": null,
+                "winner_name": "UE Quart",
+                "winner_basis": "final",
+                "extra_time": false
+              },
+              {
+                "id": "micfootball-final-2",
+                "round_id": "final",
+                "stage": "Final",
+                "home_name": "Atlético Madrid",
+                "away_name": "Real Betis",
+                "home_goals": 1,
+                "away_goals": 0,
+                "status": "final",
+                "note": "Archived category source row; excluded from the MIC U12-A view.",
+                "sort_order": 2,
+                "score_status": null,
+                "home_penalties": null,
+                "away_penalties": null,
+                "winner_name": "Atlético Madrid",
+                "winner_basis": "final",
+                "extra_time": false
+              },
+              {
+                "id": "micfootball-final-3",
+                "round_id": "final",
+                "stage": "Final",
+                "home_name": "Barcelona",
+                "away_name": "Roma",
+                "home_goals": 2,
+                "away_goals": 1,
+                "status": "final",
+                "note": "Archived category source row; excluded from the MIC U12-A view.",
+                "sort_order": 3,
+                "score_status": null,
+                "home_penalties": null,
+                "away_penalties": null,
+                "winner_name": "Barcelona",
+                "winner_basis": "final",
+                "extra_time": false
+              },
+              {
+                "id": "micfootball-final-4",
+                "round_id": "final",
+                "stage": "Final",
+                "home_name": "Rayo Vallecano",
+                "away_name": "Atlético Madrid",
+                "home_goals": 1,
+                "away_goals": 0,
+                "status": "final",
+                "note": "Archived category source row; excluded from the MIC U12-A view.",
+                "sort_order": 4,
+                "score_status": null,
+                "home_penalties": null,
+                "away_penalties": null,
+                "winner_name": "Rayo Vallecano",
+                "winner_basis": "final",
+                "extra_time": false
+              },
+              {
+                "id": "micfootball-final-5",
+                "round_id": "final",
+                "stage": "Final",
+                "home_name": "Atlético Madrid",
+                "away_name": "LA Galaxy",
+                "home_goals": 1,
+                "away_goals": 0,
+                "status": "final",
+                "note": "Archived category source row; excluded from the MIC U12-A view.",
+                "sort_order": 5,
+                "score_status": null,
+                "home_penalties": null,
+                "away_penalties": null,
+                "winner_name": "Atlético Madrid",
+                "winner_basis": "final",
+                "extra_time": false
+              },
+              {
+                "id": "micfootball-final-6",
+                "round_id": "final",
+                "stage": "Final",
+                "home_name": "Ajax",
+                "away_name": "New York SC",
+                "home_goals": null,
+                "away_goals": null,
+                "status": "final",
+                "note": "Archived category source row; excluded from the MIC U12-A view.",
+                "sort_order": 6,
+                "score_status": "unavailable",
+                "home_penalties": null,
+                "away_penalties": null,
+                "winner_name": null,
+                "winner_basis": null,
+                "extra_time": false
+              },
+              {
+                "id": "micfootball-final-7",
+                "round_id": "final",
+                "stage": "Final",
+                "home_name": "FC Barcelona",
+                "away_name": "Real Madrid CF",
+                "home_goals": 1,
+                "away_goals": 0,
+                "status": "final",
+                "note": "U12-A final; Final match from the supplied MICFootball 2026 U12-A extract: https://live.micfootball.com/",
+                "sort_order": 7,
+                "score_status": null,
+                "home_penalties": null,
+                "away_penalties": null,
+                "winner_name": "Barcelona",
+                "winner_basis": "final",
+                "extra_time": false
+              },
+              {
+                "id": "micfootball-final-8",
+                "round_id": "final",
+                "stage": "Final",
+                "home_name": "Ajax",
+                "away_name": "Santutxu",
+                "home_goals": 5,
+                "away_goals": 0,
+                "status": "final",
+                "note": "Archived category source row; excluded from the MIC U12-A view.",
+                "sort_order": 8,
+                "score_status": null,
+                "home_penalties": null,
+                "away_penalties": null,
+                "winner_name": "Ajax",
+                "winner_basis": "final",
+                "extra_time": false
+              },
+              {
+                "id": "micfootball-final-9",
+                "round_id": "final",
+                "stage": "Final",
+                "home_name": "Valencia Féminas",
+                "away_name": "Futfem",
+                "home_goals": 1,
+                "away_goals": 0,
+                "status": "final",
+                "note": "Archived category source row; excluded from the MIC U12-A view.",
+                "sort_order": 9,
+                "score_status": null,
+                "home_penalties": null,
+                "away_penalties": null,
+                "winner_name": "Valencia Féminas",
+                "winner_basis": "final",
+                "extra_time": false
+              }
+            ],
+            "past_editions": []
+          },
+          "scorers": [],
+          "news_ids": []
+        }
+      ]
+    }
+  ],
+  "news": [],
+  "legacy": []
+}
+

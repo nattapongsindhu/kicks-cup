@@ -1,0 +1,16 @@
+{% if query_too_short %}
+  <div class="search-empty">Type at least 2 characters.</div>
+{% else %}
+  {% if !has_results %}
+    <div class="search-empty">No active team matches Ã¢â‚¬Å“{{ query }}Ã¢â‚¬Â.</div>
+  {% else %}
+    {% for result in results %}
+      <a class="search-result-row" href="{{ result.href }}">
+        <span class="search-result-name">{{ result.team_name }}</span>
+        <span class="search-result-context">{{ result.competition_name }} Ã‚· {{ result.group_name }} Ã‚· {{ result.season_label }}</span>
+      </a>
+    {% endfor %}
+  {% endif %}
+{% endif %}
+
+
