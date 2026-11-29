@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/nattapongsindhu/kicks-cup/actions/workflows/ci.yml/badge.svg)](https://github.com/nattapongsindhu/kicks-cup/actions/workflows/ci.yml)
 [![Live website](https://img.shields.io/website?url=https%3A%2F%2Fkicks-cup.onrender.com&label=live%20website)](https://kicks-cup.onrender.com)
-[![Deploy on Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy)
+[![Deploy to Render](https://img.shields.io/badge/deploy%20to-Render-46E3B7?logo=render&logoColor=white)](https://render.com/deploy)
 [![Rust](https://img.shields.io/badge/Rust-71.1%25-orange?logo=rust)](https://www.rust-lang.org/)
 [![HTML](https://img.shields.io/badge/HTML-13.7%25-E34F26?logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML)
 [![CSS](https://img.shields.io/badge/CSS-12.9%25-1572B6?logo=css3&logoColor=white)](https://developer.mozilla.org/docs/Web/CSS)
