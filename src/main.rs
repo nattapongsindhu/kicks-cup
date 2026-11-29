@@ -32,7 +32,15 @@ async fn main() -> Result<()> {
                 .await
                 .context("failed to load PostgreSQL mode")?;
             let team_registry = load_team_registry()?;
-            AppData::from_seed_with_registry(database_data.seed, team_registry)
+            let database_app = AppData::from_seed_with_registry(database_data.seed, team_registry);
+            if database_app.active_competitions().next().is_none() {
+                tracing::warn!(
+                    "PostgreSQL is connected but contains no active competitions; falling back to reviewed seed"
+                );
+                load_preview().await?
+            } else {
+                database_app
+            }
         }
     } else {
         load_preview().await?
